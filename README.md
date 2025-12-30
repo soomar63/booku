@@ -30,7 +30,7 @@ sudo apt install epiphany-browser falkon firefox chromium
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/soomar63/booku.git
 
 Make the script executable:
 
